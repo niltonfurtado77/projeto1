@@ -1,0 +1,7 @@
+{
+  "name": "MarineLogic - Gestão Portuária Inteligente",
+  "description": "Plataforma avançada de logística marítima com rastreamento via blockchain, analytics em tempo real e gestão de frotas.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
